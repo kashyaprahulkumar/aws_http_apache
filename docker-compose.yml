@@ -1,0 +1,12 @@
+services: 
+  web: 
+    build: .
+    ports:
+      - "8080:80"
+    environment:
+      # Pass your RDS details here as environment variables
+      - DB_HOST=db.cr68e8qamuya.eu-north-1.rds.amazonaws.com
+      - DB_USER=admin
+      - DB_PASS=9702345645
+      - DB_NAME=project
+
